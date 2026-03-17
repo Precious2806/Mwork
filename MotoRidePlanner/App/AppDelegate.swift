@@ -1,18 +1,13 @@
-//
-//  AppDelegate.swift
-//  MotoRidePlanner
-//
-//  Created by Тима on 17.02.2026.
-//
-
 import UIKit
+import YandexMapsMobile
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
-
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        YMKMapKit.setApiKey("87ac04b2-aabb-49c7-a476-4fea0da9804b")
+        YMKMapKit.sharedInstance()
         // Override point for customization after application launch.
         return true
     }

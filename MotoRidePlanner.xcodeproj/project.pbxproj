@@ -6,47 +6,238 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		22257A5D2F57982800907040 /* RouteDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22257A5C2F57982600907040 /* RouteDetailsViewController.swift */; };
+		22257A5F2F5798B100907040 /* RideLogDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22257A5E2F5798AD00907040 /* RideLogDataManager.swift */; };
+		22437BDA2F6071D700E596D8 /* MotorcycleProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22437BD92F6071D500E596D8 /* MotorcycleProfile.swift */; };
+		22437BDC2F6071E500E596D8 /* MotorcycleProfileDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22437BDB2F6071E400E596D8 /* MotorcycleProfileDataManager.swift */; };
+		22437BDE2F6071F700E596D8 /* EditMotorcycleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22437BDD2F6071F400E596D8 /* EditMotorcycleViewController.swift */; };
+		22437BE02F60800F00E596D8 /* MaintenanceItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22437BDF2F60800E00E596D8 /* MaintenanceItem.swift */; };
+		22437BE22F60802900E596D8 /* MaintenanceDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22437BE12F60802800E596D8 /* MaintenanceDataManager.swift */; };
+		22437BE42F60804300E596D8 /* AddMaintenanceItemViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22437BE32F60804100E596D8 /* AddMaintenanceItemViewController.swift */; };
+		2262D2692F57B409001233EE /* YandexGeocoderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2262D2682F57B407001233EE /* YandexGeocoderService.swift */; };
+		22E6E2B92F51C49500C211FC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2B82F51C49200C211FC /* Theme.swift */; };
+		22E6E2BB2F51C4B700C211FC /* AppAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2BA2F51C4B500C211FC /* AppAppearance.swift */; };
+		22E6E2BE2F51C58F00C211FC /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2BD2F51C58D00C211FC /* PrimaryButton.swift */; };
+		22E6E2C02F51C5DB00C211FC /* PrimaryTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2BF2F51C5DA00C211FC /* PrimaryTextField.swift */; };
+		22E6E2C22F51C98900C211FC /* RegisterEmailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2C12F51C98800C211FC /* RegisterEmailViewController.swift */; };
+		22E6E2C42F51C99E00C211FC /* RegisterPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2C32F51C99E00C211FC /* RegisterPasswordViewController.swift */; };
+		22E6E2C62F51C9B900C211FC /* RegisterConfirmViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2C52F51C9B200C211FC /* RegisterConfirmViewController.swift */; };
+		22E6E2C82F51C9DF00C211FC /* UITextField+PasswordToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2C72F51C9DD00C211FC /* UITextField+PasswordToggle.swift */; };
+		22E6E2CA2F51CB8B00C211FC /* SecondaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2C92F51CB8900C211FC /* SecondaryButton.swift */; };
+		22E6E2CD2F51CEAD00C211FC /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2CC2F51CEAC00C211FC /* KeychainService.swift */; };
+		22E6E2CF2F51CEC200C211FC /* SessionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2CE2F51CEC100C211FC /* SessionService.swift */; };
+		22E6E2D12F51EB7900C211FC /* UIViewController+LeftTitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2D02F51EB7800C211FC /* UIViewController+LeftTitle.swift */; };
+		22E6E2D42F52FA2000C211FC /* RideStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2D32F52FA1E00C211FC /* RideStats.swift */; };
+		22E6E2D62F52FA3800C211FC /* RideDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2D52F52FA3600C211FC /* RideDataManager.swift */; };
+		22E6E2D92F52FA6500C211FC /* Notification+Names.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2D82F52FA6400C211FC /* Notification+Names.swift */; };
+		22E6E2DC2F52FD4000C211FC /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2DB2F52FD3F00C211FC /* HomeViewModel.swift */; };
+		22E6E2DE2F52FF6D00C211FC /* Route.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2DD2F52FF6B00C211FC /* Route.swift */; };
+		22E6E2E02F52FF8C00C211FC /* RoutesDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2DF2F52FF8B00C211FC /* RoutesDataManager.swift */; };
+		22E6E2E22F52FF9F00C211FC /* Notification+Routes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2E12F52FF9E00C211FC /* Notification+Routes.swift */; };
+		22E6E2E72F53015E00C211FC /* AddRouteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2E62F53015D00C211FC /* AddRouteViewController.swift */; };
+		22E6E2E92F53016900C211FC /* RouteCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2E82F53016800C211FC /* RouteCell.swift */; };
+		22E6E2EB2F53017200C211FC /* RoutesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2EA2F53017100C211FC /* RoutesViewModel.swift */; };
+		22E6E2F32F5302CB00C211FC /* RideLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2F22F5302CA00C211FC /* RideLogViewModel.swift */; };
+		22E6E2F82F5302F500C211FC /* MaintenanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2F72F5302F400C211FC /* MaintenanceViewModel.swift */; };
+		22E6E2FD2F53032100C211FC /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E6E2FC2F53032000C211FC /* ProfileViewModel.swift */; };
+		22F6E6EF2F44C36A007ED619 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E6E82F44C36A007ED619 /* AppDelegate.swift */; };
+		22F6E6F02F44C36A007ED619 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E6ED2F44C36A007ED619 /* SceneDelegate.swift */; };
+		22F6E6F12F44C36A007ED619 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22F6E6E92F44C36A007ED619 /* Assets.xcassets */; };
+		22F6E6F32F44C36A007ED619 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 22F6E6EC2F44C36A007ED619 /* LaunchScreen.storyboard */; };
+		22F6E6F92F44C3D9007ED619 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E6F82F44C3D5007ED619 /* AppCoordinator.swift */; };
+		22F6E6FB2F44C3EE007ED619 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E6FA2F44C3ED007ED619 /* Coordinator.swift */; };
+		22F6E6FE2F44C410007ED619 /* AuthCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E6FD2F44C40E007ED619 /* AuthCoordinator.swift */; };
+		22F6E7002F44C41C007ED619 /* WelcomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E6FF2F44C41A007ED619 /* WelcomeViewController.swift */; };
+		22F6E7022F44C428007ED619 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E7012F44C426007ED619 /* LoginViewController.swift */; };
+		22F6E7072F44C476007ED619 /* MainTabCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E7062F44C475007ED619 /* MainTabCoordinator.swift */; };
+		22F6E70A2F44C4A3007ED619 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E7092F44C4A1007ED619 /* HomeViewController.swift */; };
+		22F6E70C2F44C4AD007ED619 /* RoutesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E70B2F44C4AB007ED619 /* RoutesViewController.swift */; };
+		22F6E70E2F44C4B9007ED619 /* RideLogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E70D2F44C4B8007ED619 /* RideLogViewController.swift */; };
+		22F6E7102F44C4C5007ED619 /* MaintenanceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E70F2F44C4C4007ED619 /* MaintenanceViewController.swift */; };
+		22F6E7122F44C4CD007ED619 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F6E7112F44C4CC007ED619 /* ProfileViewController.swift */; };
+		EA8145B98BEC7E6D37E98F11 /* Pods_MotoRidePlanner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 263DC78A68E18F0F90BA7015 /* Pods_MotoRidePlanner.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		22257A5C2F57982600907040 /* RouteDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteDetailsViewController.swift; sourceTree = "<group>"; };
+		22257A5E2F5798AD00907040 /* RideLogDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideLogDataManager.swift; sourceTree = "<group>"; };
+		22437BD92F6071D500E596D8 /* MotorcycleProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotorcycleProfile.swift; sourceTree = "<group>"; };
+		22437BDB2F6071E400E596D8 /* MotorcycleProfileDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotorcycleProfileDataManager.swift; sourceTree = "<group>"; };
+		22437BDD2F6071F400E596D8 /* EditMotorcycleViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditMotorcycleViewController.swift; sourceTree = "<group>"; };
+		22437BDF2F60800E00E596D8 /* MaintenanceItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceItem.swift; sourceTree = "<group>"; };
+		22437BE12F60802800E596D8 /* MaintenanceDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceDataManager.swift; sourceTree = "<group>"; };
+		22437BE32F60804100E596D8 /* AddMaintenanceItemViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMaintenanceItemViewController.swift; sourceTree = "<group>"; };
+		2262D2682F57B407001233EE /* YandexGeocoderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YandexGeocoderService.swift; sourceTree = "<group>"; };
+		22E6E2B82F51C49200C211FC /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		22E6E2BA2F51C4B500C211FC /* AppAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAppearance.swift; sourceTree = "<group>"; };
+		22E6E2BD2F51C58D00C211FC /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		22E6E2BF2F51C5DA00C211FC /* PrimaryTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryTextField.swift; sourceTree = "<group>"; };
+		22E6E2C12F51C98800C211FC /* RegisterEmailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterEmailViewController.swift; sourceTree = "<group>"; };
+		22E6E2C32F51C99E00C211FC /* RegisterPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterPasswordViewController.swift; sourceTree = "<group>"; };
+		22E6E2C52F51C9B200C211FC /* RegisterConfirmViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterConfirmViewController.swift; sourceTree = "<group>"; };
+		22E6E2C72F51C9DD00C211FC /* UITextField+PasswordToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITextField+PasswordToggle.swift"; sourceTree = "<group>"; };
+		22E6E2C92F51CB8900C211FC /* SecondaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondaryButton.swift; sourceTree = "<group>"; };
+		22E6E2CC2F51CEAC00C211FC /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		22E6E2CE2F51CEC100C211FC /* SessionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionService.swift; sourceTree = "<group>"; };
+		22E6E2D02F51EB7800C211FC /* UIViewController+LeftTitle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+LeftTitle.swift"; sourceTree = "<group>"; };
+		22E6E2D32F52FA1E00C211FC /* RideStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideStats.swift; sourceTree = "<group>"; };
+		22E6E2D52F52FA3600C211FC /* RideDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDataManager.swift; sourceTree = "<group>"; };
+		22E6E2D82F52FA6400C211FC /* Notification+Names.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Notification+Names.swift"; sourceTree = "<group>"; };
+		22E6E2DB2F52FD3F00C211FC /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		22E6E2DD2F52FF6B00C211FC /* Route.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Route.swift; sourceTree = "<group>"; };
+		22E6E2DF2F52FF8B00C211FC /* RoutesDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutesDataManager.swift; sourceTree = "<group>"; };
+		22E6E2E12F52FF9E00C211FC /* Notification+Routes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Notification+Routes.swift"; sourceTree = "<group>"; };
+		22E6E2E62F53015D00C211FC /* AddRouteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRouteViewController.swift; sourceTree = "<group>"; };
+		22E6E2E82F53016800C211FC /* RouteCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteCell.swift; sourceTree = "<group>"; };
+		22E6E2EA2F53017100C211FC /* RoutesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutesViewModel.swift; sourceTree = "<group>"; };
+		22E6E2F22F5302CA00C211FC /* RideLogViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideLogViewModel.swift; sourceTree = "<group>"; };
+		22E6E2F72F5302F400C211FC /* MaintenanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceViewModel.swift; sourceTree = "<group>"; };
+		22E6E2FC2F53032000C211FC /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
 		22F6E6D02F44C347007ED619 /* MotoRidePlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MotoRidePlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		22F6E6E82F44C36A007ED619 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		22F6E6E92F44C36A007ED619 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		22F6E6EA2F44C36A007ED619 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		22F6E6EB2F44C36A007ED619 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		22F6E6ED2F44C36A007ED619 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		22F6E6F82F44C3D5007ED619 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		22F6E6FA2F44C3ED007ED619 /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
+		22F6E6FD2F44C40E007ED619 /* AuthCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthCoordinator.swift; sourceTree = "<group>"; };
+		22F6E6FF2F44C41A007ED619 /* WelcomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeViewController.swift; sourceTree = "<group>"; };
+		22F6E7012F44C426007ED619 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		22F6E7062F44C475007ED619 /* MainTabCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabCoordinator.swift; sourceTree = "<group>"; };
+		22F6E7092F44C4A1007ED619 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		22F6E70B2F44C4AB007ED619 /* RoutesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutesViewController.swift; sourceTree = "<group>"; };
+		22F6E70D2F44C4B8007ED619 /* RideLogViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideLogViewController.swift; sourceTree = "<group>"; };
+		22F6E70F2F44C4C4007ED619 /* MaintenanceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceViewController.swift; sourceTree = "<group>"; };
+		22F6E7112F44C4CC007ED619 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		263DC78A68E18F0F90BA7015 /* Pods_MotoRidePlanner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MotoRidePlanner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C27093E041C38A1CEC8283E0 /* Pods-MotoRidePlanner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MotoRidePlanner.debug.xcconfig"; path = "Target Support Files/Pods-MotoRidePlanner/Pods-MotoRidePlanner.debug.xcconfig"; sourceTree = "<group>"; };
+		F8F2C8C7F64FE0B61DC900DE /* Pods-MotoRidePlanner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MotoRidePlanner.release.xcconfig"; path = "Target Support Files/Pods-MotoRidePlanner/Pods-MotoRidePlanner.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		22F6E6E22F44C348007ED619 /* Exceptions for "MotoRidePlanner" folder in "MotoRidePlanner" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 22F6E6CF2F44C347007ED619 /* MotoRidePlanner */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		22F6E6D22F44C347007ED619 /* MotoRidePlanner */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				22F6E6E22F44C348007ED619 /* Exceptions for "MotoRidePlanner" folder in "MotoRidePlanner" target */,
-			);
-			path = MotoRidePlanner;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		22F6E6CD2F44C347007ED619 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EA8145B98BEC7E6D37E98F11 /* Pods_MotoRidePlanner.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2262D2672F57B3F7001233EE /* Maps */ = {
+			isa = PBXGroup;
+			children = (
+				2262D2682F57B407001233EE /* YandexGeocoderService.swift */,
+			);
+			path = Maps;
+			sourceTree = "<group>";
+		};
+		22E6E2BC2F51C57700C211FC /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				22E6E2C92F51CB8900C211FC /* SecondaryButton.swift */,
+				22E6E2BF2F51C5DA00C211FC /* PrimaryTextField.swift */,
+				22E6E2BD2F51C58D00C211FC /* PrimaryButton.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		22E6E2CB2F51CE8900C211FC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				22437BE12F60802800E596D8 /* MaintenanceDataManager.swift */,
+				22437BDB2F6071E400E596D8 /* MotorcycleProfileDataManager.swift */,
+				22257A5E2F5798AD00907040 /* RideLogDataManager.swift */,
+				22E6E2DF2F52FF8B00C211FC /* RoutesDataManager.swift */,
+				22E6E2D52F52FA3600C211FC /* RideDataManager.swift */,
+				22E6E2CE2F51CEC100C211FC /* SessionService.swift */,
+				22E6E2CC2F51CEAC00C211FC /* KeychainService.swift */,
+				2262D2672F57B3F7001233EE /* Maps */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		22E6E2D22F52FA1500C211FC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				22437BDF2F60800E00E596D8 /* MaintenanceItem.swift */,
+				22437BD92F6071D500E596D8 /* MotorcycleProfile.swift */,
+				22E6E2DD2F52FF6B00C211FC /* Route.swift */,
+				22E6E2D32F52FA1E00C211FC /* RideStats.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		22E6E2D72F52FA5800C211FC /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				22E6E2E12F52FF9E00C211FC /* Notification+Routes.swift */,
+				22E6E2D82F52FA6400C211FC /* Notification+Names.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		22E6E2E52F53012300C211FC /* Routes */ = {
+			isa = PBXGroup;
+			children = (
+				22257A5C2F57982600907040 /* RouteDetailsViewController.swift */,
+				22E6E2EA2F53017100C211FC /* RoutesViewModel.swift */,
+				22E6E2E82F53016800C211FC /* RouteCell.swift */,
+				22E6E2E62F53015D00C211FC /* AddRouteViewController.swift */,
+				22F6E70B2F44C4AB007ED619 /* RoutesViewController.swift */,
+			);
+			path = Routes;
+			sourceTree = "<group>";
+		};
+		22E6E2EE2F53026600C211FC /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				22F6E7092F44C4A1007ED619 /* HomeViewController.swift */,
+				22E6E2DB2F52FD3F00C211FC /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		22E6E2F12F5302A800C211FC /* RideLog */ = {
+			isa = PBXGroup;
+			children = (
+				22E6E2F22F5302CA00C211FC /* RideLogViewModel.swift */,
+				22F6E70D2F44C4B8007ED619 /* RideLogViewController.swift */,
+			);
+			path = RideLog;
+			sourceTree = "<group>";
+		};
+		22E6E2F62F5302E100C211FC /* Maintenance */ = {
+			isa = PBXGroup;
+			children = (
+				22437BE32F60804100E596D8 /* AddMaintenanceItemViewController.swift */,
+				22437BDD2F6071F400E596D8 /* EditMotorcycleViewController.swift */,
+				22E6E2F72F5302F400C211FC /* MaintenanceViewModel.swift */,
+				22F6E70F2F44C4C4007ED619 /* MaintenanceViewController.swift */,
+			);
+			path = Maintenance;
+			sourceTree = "<group>";
+		};
+		22E6E2FB2F53030A00C211FC /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				22E6E2FC2F53032000C211FC /* ProfileViewModel.swift */,
+				22F6E7112F44C4CC007ED619 /* ProfileViewController.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
 		22F6E6C72F44C347007ED619 = {
 			isa = PBXGroup;
 			children = (
-				22F6E6D22F44C347007ED619 /* MotoRidePlanner */,
+				22F6E6EE2F44C36A007ED619 /* MotoRidePlanner */,
 				22F6E6D12F44C347007ED619 /* Products */,
+				3EFB35766BF6ACDF2DAEA949 /* Pods */,
+				89E8051E8BD9407C1F519561 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +249,97 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		22F6E6EE2F44C36A007ED619 /* MotoRidePlanner */ = {
+			isa = PBXGroup;
+			children = (
+				22F6E6F42F44C374007ED619 /* App */,
+				22F6E6F62F44C397007ED619 /* Core */,
+				22E6E2BC2F51C57700C211FC /* DesignSystem */,
+				22E6E2D72F52FA5800C211FC /* Extensions */,
+				22E6E2D22F52FA1500C211FC /* Models */,
+				22E6E2CB2F51CE8900C211FC /* Services */,
+				22F6E6F72F44C3AD007ED619 /* Features */,
+				22F6E6E92F44C36A007ED619 /* Assets.xcassets */,
+				22F6E6EA2F44C36A007ED619 /* Info.plist */,
+				22F6E6EC2F44C36A007ED619 /* LaunchScreen.storyboard */,
+			);
+			path = MotoRidePlanner;
+			sourceTree = "<group>";
+		};
+		22F6E6F42F44C374007ED619 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				22E6E2BA2F51C4B500C211FC /* AppAppearance.swift */,
+				22F6E6F82F44C3D5007ED619 /* AppCoordinator.swift */,
+				22F6E6E82F44C36A007ED619 /* AppDelegate.swift */,
+				22F6E6ED2F44C36A007ED619 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		22F6E6F62F44C397007ED619 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				22E6E2D02F51EB7800C211FC /* UIViewController+LeftTitle.swift */,
+				22E6E2C72F51C9DD00C211FC /* UITextField+PasswordToggle.swift */,
+				22E6E2B82F51C49200C211FC /* Theme.swift */,
+				22F6E6FA2F44C3ED007ED619 /* Coordinator.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		22F6E6F72F44C3AD007ED619 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				22F6E6FC2F44C3FF007ED619 /* Auth */,
+				22F6E7052F44C438007ED619 /* Main */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		22F6E6FC2F44C3FF007ED619 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				22E6E2C52F51C9B200C211FC /* RegisterConfirmViewController.swift */,
+				22E6E2C32F51C99E00C211FC /* RegisterPasswordViewController.swift */,
+				22E6E2C12F51C98800C211FC /* RegisterEmailViewController.swift */,
+				22F6E7012F44C426007ED619 /* LoginViewController.swift */,
+				22F6E6FF2F44C41A007ED619 /* WelcomeViewController.swift */,
+				22F6E6FD2F44C40E007ED619 /* AuthCoordinator.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		22F6E7052F44C438007ED619 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				22F6E7062F44C475007ED619 /* MainTabCoordinator.swift */,
+				22E6E2FB2F53030A00C211FC /* Profile */,
+				22E6E2F62F5302E100C211FC /* Maintenance */,
+				22E6E2F12F5302A800C211FC /* RideLog */,
+				22E6E2EE2F53026600C211FC /* Home */,
+				22E6E2E52F53012300C211FC /* Routes */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		3EFB35766BF6ACDF2DAEA949 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				C27093E041C38A1CEC8283E0 /* Pods-MotoRidePlanner.debug.xcconfig */,
+				F8F2C8C7F64FE0B61DC900DE /* Pods-MotoRidePlanner.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		89E8051E8BD9407C1F519561 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				263DC78A68E18F0F90BA7015 /* Pods_MotoRidePlanner.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,20 +347,17 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 22F6E6E32F44C348007ED619 /* Build configuration list for PBXNativeTarget "MotoRidePlanner" */;
 			buildPhases = (
+				22E09D1E0B111EAD61B14673 /* [CP] Check Pods Manifest.lock */,
 				22F6E6CC2F44C347007ED619 /* Sources */,
 				22F6E6CD2F44C347007ED619 /* Frameworks */,
 				22F6E6CE2F44C347007ED619 /* Resources */,
+				6028FAF4C323C59FECC1B6A2 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				22F6E6D22F44C347007ED619 /* MotoRidePlanner */,
-			);
 			name = MotoRidePlanner;
-			packageProductDependencies = (
-			);
 			productName = MotoRidePlanner;
 			productReference = 22F6E6D02F44C347007ED619 /* MotoRidePlanner.app */;
 			productType = "com.apple.product-type.application";
@@ -107,6 +386,9 @@
 			);
 			mainGroup = 22F6E6C72F44C347007ED619;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				22036CD72F57BE9400C9F6DC /* XCRemoteSwiftPackageReference "yandexmapkit-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 22F6E6D12F44C347007ED619 /* Products */;
 			projectDirPath = "";
@@ -122,37 +404,145 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22F6E6F12F44C36A007ED619 /* Assets.xcassets in Resources */,
+				22F6E6F32F44C36A007ED619 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		22E09D1E0B111EAD61B14673 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MotoRidePlanner-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6028FAF4C323C59FECC1B6A2 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MotoRidePlanner/Pods-MotoRidePlanner-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MotoRidePlanner/Pods-MotoRidePlanner-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MotoRidePlanner/Pods-MotoRidePlanner-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		22F6E6CC2F44C347007ED619 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22E6E2CA2F51CB8B00C211FC /* SecondaryButton.swift in Sources */,
+				22F6E7102F44C4C5007ED619 /* MaintenanceViewController.swift in Sources */,
+				22E6E2EB2F53017200C211FC /* RoutesViewModel.swift in Sources */,
+				22F6E7022F44C428007ED619 /* LoginViewController.swift in Sources */,
+				22E6E2DE2F52FF6D00C211FC /* Route.swift in Sources */,
+				22E6E2FD2F53032100C211FC /* ProfileViewModel.swift in Sources */,
+				22257A5F2F5798B100907040 /* RideLogDataManager.swift in Sources */,
+				22F6E70C2F44C4AD007ED619 /* RoutesViewController.swift in Sources */,
+				22F6E6FE2F44C410007ED619 /* AuthCoordinator.swift in Sources */,
+				22F6E7122F44C4CD007ED619 /* ProfileViewController.swift in Sources */,
+				22F6E6FB2F44C3EE007ED619 /* Coordinator.swift in Sources */,
+				22E6E2E22F52FF9F00C211FC /* Notification+Routes.swift in Sources */,
+				22E6E2CD2F51CEAD00C211FC /* KeychainService.swift in Sources */,
+				22E6E2C02F51C5DB00C211FC /* PrimaryTextField.swift in Sources */,
+				22E6E2BE2F51C58F00C211FC /* PrimaryButton.swift in Sources */,
+				22E6E2D12F51EB7900C211FC /* UIViewController+LeftTitle.swift in Sources */,
+				22E6E2D42F52FA2000C211FC /* RideStats.swift in Sources */,
+				22437BE42F60804300E596D8 /* AddMaintenanceItemViewController.swift in Sources */,
+				22437BE22F60802900E596D8 /* MaintenanceDataManager.swift in Sources */,
+				2262D2692F57B409001233EE /* YandexGeocoderService.swift in Sources */,
+				22E6E2C62F51C9B900C211FC /* RegisterConfirmViewController.swift in Sources */,
+				22E6E2C22F51C98900C211FC /* RegisterEmailViewController.swift in Sources */,
+				22E6E2CF2F51CEC200C211FC /* SessionService.swift in Sources */,
+				22E6E2DC2F52FD4000C211FC /* HomeViewModel.swift in Sources */,
+				22E6E2C82F51C9DF00C211FC /* UITextField+PasswordToggle.swift in Sources */,
+				22E6E2D62F52FA3800C211FC /* RideDataManager.swift in Sources */,
+				22437BDA2F6071D700E596D8 /* MotorcycleProfile.swift in Sources */,
+				22E6E2D92F52FA6500C211FC /* Notification+Names.swift in Sources */,
+				22E6E2E72F53015E00C211FC /* AddRouteViewController.swift in Sources */,
+				22F6E7072F44C476007ED619 /* MainTabCoordinator.swift in Sources */,
+				22F6E70A2F44C4A3007ED619 /* HomeViewController.swift in Sources */,
+				22F6E6F92F44C3D9007ED619 /* AppCoordinator.swift in Sources */,
+				22E6E2F82F5302F500C211FC /* MaintenanceViewModel.swift in Sources */,
+				22437BDE2F6071F700E596D8 /* EditMotorcycleViewController.swift in Sources */,
+				22E6E2C42F51C99E00C211FC /* RegisterPasswordViewController.swift in Sources */,
+				22F6E7002F44C41C007ED619 /* WelcomeViewController.swift in Sources */,
+				22437BE02F60800F00E596D8 /* MaintenanceItem.swift in Sources */,
+				22F6E6EF2F44C36A007ED619 /* AppDelegate.swift in Sources */,
+				22E6E2B92F51C49500C211FC /* Theme.swift in Sources */,
+				22E6E2E02F52FF8C00C211FC /* RoutesDataManager.swift in Sources */,
+				22F6E6F02F44C36A007ED619 /* SceneDelegate.swift in Sources */,
+				22F6E70E2F44C4B9007ED619 /* RideLogViewController.swift in Sources */,
+				22437BDC2F6071E500E596D8 /* MotorcycleProfileDataManager.swift in Sources */,
+				22E6E2BB2F51C4B700C211FC /* AppAppearance.swift in Sources */,
+				22257A5D2F57982800907040 /* RouteDetailsViewController.swift in Sources */,
+				22E6E2E92F53016900C211FC /* RouteCell.swift in Sources */,
+				22E6E2F32F5302CB00C211FC /* RideLogViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		22F6E6EC2F44C36A007ED619 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				22F6E6EB2F44C36A007ED619 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		22F6E6E42F44C348007ED619 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C27093E041C38A1CEC8283E0 /* Pods-MotoRidePlanner.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = D4PURWHXHS;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MotoRidePlanner/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -172,19 +562,21 @@
 		};
 		22F6E6E52F44C348007ED619 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F8F2C8C7F64FE0B61DC900DE /* Pods-MotoRidePlanner.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = D4PURWHXHS;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MotoRidePlanner/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -345,6 +737,17 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		22036CD72F57BE9400C9F6DC /* XCRemoteSwiftPackageReference "yandexmapkit-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/yandexmobile/yandexmapkit-ios";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
 	};
 	rootObject = 22F6E6C82F44C347007ED619 /* Project object */;
 }
